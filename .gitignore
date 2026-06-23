@@ -1,0 +1,19 @@
+known_faces/
+config.json
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+hand_landmarker.task
+hand_to_motor_WORKING_BACKUP_*.py
+
+# Old local practice/test files that are not part of the portfolio project.
+arduino_serial_control.py
+camera_test.py
+camera_test_2.py
+SecondTraining.py
+Training.py
+videotutorial.py
+WORKING_STATE_*.md

@@ -1,0 +1,9 @@
+{
+  "arduino_port": "COM3",
+  "baud_rate": 9600,
+  "authorized_names": ["your_name_here"],
+  "known_faces_root": "known_faces",
+  "face_confidence_threshold": 70,
+  "unlock_frames_required": 5,
+  "lock_frames_required": 10
+}
